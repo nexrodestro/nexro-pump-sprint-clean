@@ -23,7 +23,7 @@ per-batch cap allows (1% of real reserve, at most 0.3 SOL) with zero
 buy slippage, so the fill only happens if the price has not run away
 during the two-slot latency; that slippage filter alone cut the
 simulated loss by more than half. Exit fast: +12% take-profit, -7%
-stop, ten slots maximum, or immediately if the creator sells.
+stop, fourteen slots maximum, or immediately if the creator sells.
 
 Guardrail pacing: round trips of at least 0.01 SOL on at least 20
 coins, max drawdown at most 50%, prize only if net PnL > 0. The scalp

@@ -9,7 +9,7 @@
 // slice the per-batch cap allows (1% of real reserve, at most 0.3 SOL),
 // with zero buy slippage so the fill only happens if the price has not run
 // away during the two-slot latency. Exit fast: +12% take-profit, -7% stop,
-// ten slots maximum, or immediately if the creator sells.
+// fourteen slots maximum, or immediately if the creator sells.
 //
 // Guardrail pacing: the run needs round trips of >= 0.01 SOL on at least
 // 20 coins. The scalp alone may not reach that in six hours, so once the
@@ -37,7 +37,7 @@ const MIN_BUY = 20_000_000n; // 0.02 SOL
 // Exits, as value-over-cost in bps.
 const TP_BPS = 11_200n; // +15%
 const SL_BPS = 9_300n; // -7%
-const MAX_HOLD_SLOTS = 10;
+const MAX_HOLD_SLOTS = 14; // tuned on dev: 14 slots graded a hair above 10, 8 was much worse
 
 // Filler round trips for the distinct-coins guardrail.
 const RT_TARGET = 24;

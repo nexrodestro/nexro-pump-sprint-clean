@@ -5,7 +5,7 @@
 A deterministic paper-trading bot for the make.fun pump.fun replay
 competition: a confirmed-launch scalp that buys unbundled launches in
 their first three slots with zero buy slippage, exits at +12% / -7% /
-ten slots / creator sell, and paces tiny filler round trips so the
+fourteen slots / creator sell, and paces tiny filler round trips so the
 20-coin guardrail is met. See STRATEGY.md for the reasoning and the
 dev-window measurements behind it.
 
